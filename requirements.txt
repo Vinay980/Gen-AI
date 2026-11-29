@@ -16,3 +16,5 @@ sentence-transformers
 langchain_huggingface
 faiss-cpu
 langchain_chroma
+beautifulsoup4
+langchain-classic
