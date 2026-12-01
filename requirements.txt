@@ -18,3 +18,11 @@ faiss-cpu
 langchain_chroma
 beautifulsoup4
 langchain-classic
+streamlit
+langchain-core
+langchain_groq
+langchain_core
+fastapi
+uvicorn
+langserve
+sse_starlette
