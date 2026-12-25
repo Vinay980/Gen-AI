@@ -27,3 +27,7 @@ uvicorn
 langserve
 sse_starlette
 langchain_community
+pinecone-text
+pinecone-notebooks
+pinecone
+langchain-huggingface
